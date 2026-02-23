@@ -1,0 +1,565 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1683382E2F490C01009BF490 /* BlackjackTrainerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683382D2F490C01009BF490 /* BlackjackTrainerApp.swift */; };
+		168338302F490C14009BF490 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683382F2F490C14009BF490 /* RootView.swift */; };
+		168338422F490EE9009BF490 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338412F490EE9009BF490 /* Card.swift */; };
+		168338442F490F02009BF490 /* TableRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338432F490F02009BF490 /* TableRules.swift */; };
+		168338462F490F15009BF490 /* Casino.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338452F490F15009BF490 /* Casino.swift */; };
+		168338482F490F32009BF490 /* TableSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338472F490F32009BF490 /* TableSummary.swift */; };
+		1683384A2F490F3E009BF490 /* UserState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338492F490F3E009BF490 /* UserState.swift */; };
+		1683384C2F490F4F009BF490 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683384B2F490F4F009BF490 /* AppStore.swift */; };
+		1683384E2F490F6D009BF490 /* LocalPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683384D2F490F6D009BF490 /* LocalPersistence.swift */; };
+		168338502F490F7C009BF490 /* SessionSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683384F2F490F7C009BF490 /* SessionSummary.swift */; };
+		168338522F490F8E009BF490 /* DecisionTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338512F490F8E009BF490 /* DecisionTracker.swift */; };
+		168338542F490F9A009BF490 /* HandValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338532F490F9A009BF490 /* HandValue.swift */; };
+		168338562F490FA7009BF490 /* BlackjackActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338552F490FA7009BF490 /* BlackjackActions.swift */; };
+		168338582F491055009BF490 /* Counting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338572F491055009BF490 /* Counting.swift */; };
+		1683385A2F491074009BF490 /* SeededRNG.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338592F491074009BF490 /* SeededRNG.swift */; };
+		1683385C2F491080009BF490 /* Shoe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683385B2F491080009BF490 /* Shoe.swift */; };
+		1683385E2F491148009BF490 /* BlackjackRulesEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683385D2F491148009BF490 /* BlackjackRulesEngine.swift */; };
+		168338602F491162009BF490 /* TableGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683385F2F491162009BF490 /* TableGame.swift */; };
+		168338622F49119B009BF490 /* MonteCarloEV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338612F49119B009BF490 /* MonteCarloEV.swift */; };
+		168338642F4911CB009BF490 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338632F4911CB009BF490 /* HomeView.swift */; };
+		168338662F4911F7009BF490 /* PrimaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338652F4911F7009BF490 /* PrimaryCard.swift */; };
+		168338682F49120E009BF490 /* StatPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338672F49120E009BF490 /* StatPill.swift */; };
+		1683386A2F49121E009BF490 /* CasinoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338692F49121E009BF490 /* CasinoView.swift */; };
+		1683386C2F49122E009BF490 /* TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683386B2F49122E009BF490 /* TableView.swift */; };
+		1683386E2F49124B009BF490 /* ChallengeSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683386D2F49124B009BF490 /* ChallengeSetupView.swift */; };
+		168338702F49126D009BF490 /* ChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1683386F2F49126D009BF490 /* ChallengeView.swift */; };
+		168338722F49127F009BF490 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338712F49127F009BF490 /* ProfileView.swift */; };
+		168338742F49128C009BF490 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338732F49128C009BF490 /* StatsView.swift */; };
+		168338762F4C0546009BF490 /* StrategyTableStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338752F4C0546009BF490 /* StrategyTableStore.swift */; };
+		168338782F4C0597009BF490 /* StrategyEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 168338772F4C0597009BF490 /* StrategyEnvironment.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1683382D2F490C01009BF490 /* BlackjackTrainerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackTrainerApp.swift; sourceTree = "<group>"; };
+		1683382F2F490C14009BF490 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		168338412F490EE9009BF490 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		168338432F490F02009BF490 /* TableRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableRules.swift; sourceTree = "<group>"; };
+		168338452F490F15009BF490 /* Casino.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Casino.swift; sourceTree = "<group>"; };
+		168338472F490F32009BF490 /* TableSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableSummary.swift; sourceTree = "<group>"; };
+		168338492F490F3E009BF490 /* UserState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserState.swift; sourceTree = "<group>"; };
+		1683384B2F490F4F009BF490 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		1683384D2F490F6D009BF490 /* LocalPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPersistence.swift; sourceTree = "<group>"; };
+		1683384F2F490F7C009BF490 /* SessionSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSummary.swift; sourceTree = "<group>"; };
+		168338512F490F8E009BF490 /* DecisionTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecisionTracker.swift; sourceTree = "<group>"; };
+		168338532F490F9A009BF490 /* HandValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandValue.swift; sourceTree = "<group>"; };
+		168338552F490FA7009BF490 /* BlackjackActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackActions.swift; sourceTree = "<group>"; };
+		168338572F491055009BF490 /* Counting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Counting.swift; sourceTree = "<group>"; };
+		168338592F491074009BF490 /* SeededRNG.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededRNG.swift; sourceTree = "<group>"; };
+		1683385B2F491080009BF490 /* Shoe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shoe.swift; sourceTree = "<group>"; };
+		1683385D2F491148009BF490 /* BlackjackRulesEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackRulesEngine.swift; sourceTree = "<group>"; };
+		1683385F2F491162009BF490 /* TableGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableGame.swift; sourceTree = "<group>"; };
+		168338612F49119B009BF490 /* MonteCarloEV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonteCarloEV.swift; sourceTree = "<group>"; };
+		168338632F4911CB009BF490 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		168338652F4911F7009BF490 /* PrimaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryCard.swift; sourceTree = "<group>"; };
+		168338672F49120E009BF490 /* StatPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatPill.swift; sourceTree = "<group>"; };
+		168338692F49121E009BF490 /* CasinoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CasinoView.swift; sourceTree = "<group>"; };
+		1683386B2F49122E009BF490 /* TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableView.swift; sourceTree = "<group>"; };
+		1683386D2F49124B009BF490 /* ChallengeSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeSetupView.swift; sourceTree = "<group>"; };
+		1683386F2F49126D009BF490 /* ChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeView.swift; sourceTree = "<group>"; };
+		168338712F49127F009BF490 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		168338732F49128C009BF490 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		168338752F4C0546009BF490 /* StrategyTableStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrategyTableStore.swift; sourceTree = "<group>"; };
+		168338772F4C0597009BF490 /* StrategyEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrategyEnvironment.swift; sourceTree = "<group>"; };
+		16F2D7BF2F4904DE004375D9 /* BlackjackTrainerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackjackTrainerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		16F2D7BC2F4904DE004375D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		168338112F4907D2009BF490 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				168338392F490E20009BF490 /* Utils */,
+				168338382F490E1B009BF490 /* Analytics */,
+				168338372F490E16009BF490 /* Persistence */,
+				168338362F490E12009BF490 /* Engine */,
+				168338352F490E0E009BF490 /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		168338122F4907D8009BF490 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				1683383E2F490E4A009BF490 /* Profile */,
+				1683383D2F490E46009BF490 /* Challenge */,
+				1683383C2F490E42009BF490 /* Table */,
+				1683383B2F490E3E009BF490 /* Casino */,
+				1683383A2F490E3A009BF490 /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		168338132F4907DD009BF490 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				168338402F490E5B009BF490 /* Theme */,
+				1683383F2F490E53009BF490 /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		1683382C2F490B42009BF490 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1683382D2F490C01009BF490 /* BlackjackTrainerApp.swift */,
+				1683382F2F490C14009BF490 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		168338352F490E0E009BF490 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				168338412F490EE9009BF490 /* Card.swift */,
+				168338432F490F02009BF490 /* TableRules.swift */,
+				168338452F490F15009BF490 /* Casino.swift */,
+				168338472F490F32009BF490 /* TableSummary.swift */,
+				168338492F490F3E009BF490 /* UserState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		168338362F490E12009BF490 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				168338532F490F9A009BF490 /* HandValue.swift */,
+				168338552F490FA7009BF490 /* BlackjackActions.swift */,
+				168338572F491055009BF490 /* Counting.swift */,
+				168338592F491074009BF490 /* SeededRNG.swift */,
+				1683385B2F491080009BF490 /* Shoe.swift */,
+				1683385D2F491148009BF490 /* BlackjackRulesEngine.swift */,
+				1683385F2F491162009BF490 /* TableGame.swift */,
+				168338612F49119B009BF490 /* MonteCarloEV.swift */,
+				168338752F4C0546009BF490 /* StrategyTableStore.swift */,
+				168338772F4C0597009BF490 /* StrategyEnvironment.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		168338372F490E16009BF490 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				1683384B2F490F4F009BF490 /* AppStore.swift */,
+				1683384D2F490F6D009BF490 /* LocalPersistence.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		168338382F490E1B009BF490 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				1683384F2F490F7C009BF490 /* SessionSummary.swift */,
+				168338512F490F8E009BF490 /* DecisionTracker.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		168338392F490E20009BF490 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		1683383A2F490E3A009BF490 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				168338632F4911CB009BF490 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		1683383B2F490E3E009BF490 /* Casino */ = {
+			isa = PBXGroup;
+			children = (
+				168338692F49121E009BF490 /* CasinoView.swift */,
+			);
+			path = Casino;
+			sourceTree = "<group>";
+		};
+		1683383C2F490E42009BF490 /* Table */ = {
+			isa = PBXGroup;
+			children = (
+				1683386B2F49122E009BF490 /* TableView.swift */,
+				168338732F49128C009BF490 /* StatsView.swift */,
+			);
+			path = Table;
+			sourceTree = "<group>";
+		};
+		1683383D2F490E46009BF490 /* Challenge */ = {
+			isa = PBXGroup;
+			children = (
+				1683386D2F49124B009BF490 /* ChallengeSetupView.swift */,
+				1683386F2F49126D009BF490 /* ChallengeView.swift */,
+			);
+			path = Challenge;
+			sourceTree = "<group>";
+		};
+		1683383E2F490E4A009BF490 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				168338712F49127F009BF490 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		1683383F2F490E53009BF490 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				168338652F4911F7009BF490 /* PrimaryCard.swift */,
+				168338672F49120E009BF490 /* StatPill.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		168338402F490E5B009BF490 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		16F2D7B62F4904DE004375D9 = {
+			isa = PBXGroup;
+			children = (
+				168338132F4907DD009BF490 /* UI */,
+				168338122F4907D8009BF490 /* Features */,
+				168338112F4907D2009BF490 /* Core */,
+				1683382C2F490B42009BF490 /* App */,
+				16F2D7C02F4904DE004375D9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		16F2D7C02F4904DE004375D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16F2D7BF2F4904DE004375D9 /* BlackjackTrainerApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16F2D7BE2F4904DE004375D9 /* BlackjackTrainerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16F2D7CD2F4904E2004375D9 /* Build configuration list for PBXNativeTarget "BlackjackTrainerApp" */;
+			buildPhases = (
+				16F2D7BB2F4904DE004375D9 /* Sources */,
+				16F2D7BC2F4904DE004375D9 /* Frameworks */,
+				16F2D7BD2F4904DE004375D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlackjackTrainerApp;
+			productName = BlackJack_Vibe_Code;
+			productReference = 16F2D7BF2F4904DE004375D9 /* BlackjackTrainerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16F2D7B72F4904DE004375D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					16F2D7BE2F4904DE004375D9 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 16F2D7BA2F4904DE004375D9 /* Build configuration list for PBXProject "BlackjackTrainerApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 16F2D7B62F4904DE004375D9;
+			productRefGroup = 16F2D7C02F4904DE004375D9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16F2D7BE2F4904DE004375D9 /* BlackjackTrainerApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		16F2D7BD2F4904DE004375D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16F2D7BB2F4904DE004375D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				168338562F490FA7009BF490 /* BlackjackActions.swift in Sources */,
+				168338722F49127F009BF490 /* ProfileView.swift in Sources */,
+				168338302F490C14009BF490 /* RootView.swift in Sources */,
+				168338602F491162009BF490 /* TableGame.swift in Sources */,
+				168338482F490F32009BF490 /* TableSummary.swift in Sources */,
+				1683385A2F491074009BF490 /* SeededRNG.swift in Sources */,
+				1683385C2F491080009BF490 /* Shoe.swift in Sources */,
+				168338422F490EE9009BF490 /* Card.swift in Sources */,
+				1683384E2F490F6D009BF490 /* LocalPersistence.swift in Sources */,
+				168338522F490F8E009BF490 /* DecisionTracker.swift in Sources */,
+				168338442F490F02009BF490 /* TableRules.swift in Sources */,
+				168338462F490F15009BF490 /* Casino.swift in Sources */,
+				1683385E2F491148009BF490 /* BlackjackRulesEngine.swift in Sources */,
+				1683386E2F49124B009BF490 /* ChallengeSetupView.swift in Sources */,
+				1683386A2F49121E009BF490 /* CasinoView.swift in Sources */,
+				1683386C2F49122E009BF490 /* TableView.swift in Sources */,
+				168338582F491055009BF490 /* Counting.swift in Sources */,
+				168338642F4911CB009BF490 /* HomeView.swift in Sources */,
+				168338682F49120E009BF490 /* StatPill.swift in Sources */,
+				168338622F49119B009BF490 /* MonteCarloEV.swift in Sources */,
+				168338742F49128C009BF490 /* StatsView.swift in Sources */,
+				1683384A2F490F3E009BF490 /* UserState.swift in Sources */,
+				1683382E2F490C01009BF490 /* BlackjackTrainerApp.swift in Sources */,
+				1683384C2F490F4F009BF490 /* AppStore.swift in Sources */,
+				168338762F4C0546009BF490 /* StrategyTableStore.swift in Sources */,
+				168338702F49126D009BF490 /* ChallengeView.swift in Sources */,
+				168338782F4C0597009BF490 /* StrategyEnvironment.swift in Sources */,
+				168338662F4911F7009BF490 /* PrimaryCard.swift in Sources */,
+				168338542F490F9A009BF490 /* HandValue.swift in Sources */,
+				168338502F490F7C009BF490 /* SessionSummary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		16F2D7CB2F4904E2004375D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		16F2D7CC2F4904E2004375D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		16F2D7CE2F4904E2004375D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BlackJack_Vibe_Code/Preview Content\"";
+				DEVELOPMENT_TEAM = PQSTGPMCWY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.codewithjacob.BlackJack-Vibe-Code";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		16F2D7CF2F4904E2004375D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BlackJack_Vibe_Code/Preview Content\"";
+				DEVELOPMENT_TEAM = PQSTGPMCWY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.codewithjacob.BlackJack-Vibe-Code";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16F2D7BA2F4904DE004375D9 /* Build configuration list for PBXProject "BlackjackTrainerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16F2D7CB2F4904E2004375D9 /* Debug */,
+				16F2D7CC2F4904E2004375D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		16F2D7CD2F4904E2004375D9 /* Build configuration list for PBXNativeTarget "BlackjackTrainerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16F2D7CE2F4904E2004375D9 /* Debug */,
+				16F2D7CF2F4904E2004375D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 16F2D7B72F4904DE004375D9 /* Project object */;
+}
